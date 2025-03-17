@@ -59,7 +59,9 @@ To enable telemetry and tracing in your Membrane project, follow these steps:
      use PromEx, otp_app: :my_app
 
      def plugins do
-       [PromEx.Plugins.Ecto, PromEx.Plugins.Phoenix, PromEx.Plugins.Beam]
+       [...
+          Membrame.PromEx
+       ...]
      end
    end
    ```
