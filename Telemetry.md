@@ -28,8 +28,9 @@ To make the most of these traces, we've released a **[PromEx plugin](https://git
 To showcase this feature, we've prepared a demo project: [Membrane Promex Demo](https://github.com/membraneframework-labs/membrane_promex_demo). This project demonstrates how to:
 
 - Enable telemetry and tracing in a Membrane pipeline
-- Collect and export traces
-- Visualize them using Grafana
+- Collect and export traces of all membrane components and their operations
+- Deploy to [Fly.io](http://fly.io) with a single command 
+- Visualize them using out-of-the-box Grafana instance provided by Fly.io
 
 ## Getting Started
 
