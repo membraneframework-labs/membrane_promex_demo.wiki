@@ -1,5 +1,5 @@
-<img width="800" alt="417700532-
-d942662f-9356-4410-bbc6-c5f48752d4c8-2" src="https://github.com/user-attachments/assets/d92f0a80-ddcd-4c07-b9bd-4eb030fc5dc0" />
+
+![demo-gif](https://github.com/user-attachments/assets/afe95df6-d2ed-422c-9c92-7e26fa4634e7)
 
 # Introducing Telemetry and Tracing for Membrane Components
 Observability is a crucial aspect of any modern media pipeline, and we’re excited to introduce a new feature that enhances visibility into Membrane's inner workings — **telemetry and tracing for Membrane Components**!
