@@ -2,7 +2,7 @@
 d942662f-9356-4410-bbc6-c5f48752d4c8-2" src="https://github.com/user-attachments/assets/d92f0a80-ddcd-4c07-b9bd-4eb030fc5dc0" />
 
 # Introducing Telemetry and Tracing for Membrane Components
-Observability is a crucial aspect of any modern media pipeline, and we’re excited to introduce a new feature that enhances visibility into Membrane's inner workings—**telemetry and tracing for Membrane Components**!
+Observability is a crucial aspect of any modern media pipeline, and we’re excited to introduce a new feature that enhances visibility into Membrane's inner workings — **telemetry and tracing for Membrane Components**!
 
  With this new capability, you can monitor and analyze component interactions in real-time, gaining valuable insights into performance and potential bottlenecks.
 
@@ -10,7 +10,7 @@ Observability is a crucial aspect of any modern media pipeline, and we’re exci
 
 ## Why Tracing?
 
-Membrane is designed to build highly efficient multimedia pipelines, but as complexity grows, debugging and performance tuning can become challenging. telemetry and tracing provides:
+Membrane is designed to build highly efficient multimedia pipelines, but as complexity grows, debugging and performance tuning can become challenging. Telemetry and tracing provides:
 
 - **Real-time insights** into component execution
 - **Detailed breakdown** of component execution, with a customizable level of granularity down to tracing every single data buffer
@@ -36,7 +36,7 @@ To showcase this feature, we've prepared a demo project: [Membrane Promex Demo](
 
 To enable telemetry and tracing in your Membrane project, follow these steps:
 
-1. **Configure telemetry in your pipeline** in your `config.exs` according to your needs. Follow [Membrane.Telemetry](https://hexdocs.pm/membrane_core/Membrane.Telemetry.html) if uncertain what to trace
+1. **Configure telemetry in your pipeline** in your `config.exs` according to your needs. Follow [Membrane.Telemetry](https://hexdocs.pm/membrane_core/Membrane.Telemetry.html) if uncertain what to trace:
    ```elixir
     config :membrane_core,
       telemetry_flags: [
