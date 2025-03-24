@@ -12,7 +12,7 @@ Observability is a crucial aspect of any modern media pipeline, and we’re exci
 Membrane is designed to build highly efficient multimedia pipelines, but as complexity grows, debugging and performance tuning can become challenging. Telemetry provides:
 
 - **Real-time insights** into component execution
-- **Detailed breakdown** of component execution, with a customizable level of granularity down to each callback
+- **Detailed breakdown** of component execution, with a customizable level of granularity down to tracing each callback execution
 - **Performance monitoring** to detect slow operations
 - **Seamless integration** with Grafana for visualization
 
@@ -26,7 +26,7 @@ To make the most of these traces, we've created a **[PromEx plugin](https://gith
 
 To showcase this feature, we've prepared a demo project: [Membrane Promex Demo](https://github.com/membraneframework-labs/membrane_promex_demo). This project demonstrates how to:
 
-- Enable telemetry events in a Membrane pipeline
+- Enable telemetry events in Membrane pipeline
 - Collect and export traces of all Membrane components and their callbacks
 - Deploy to [Fly.io](http://fly.io) with a single command 
 - Visualize them using out-of-the-box Grafana instance provided by [Fly.io](http://fly.io)
