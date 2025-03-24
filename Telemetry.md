@@ -1,7 +1,7 @@
 
 ![demo-gif](https://github.com/user-attachments/assets/afe95df6-d2ed-422c-9c92-7e26fa4634e7)
 
-# Introducing Telemetry for Membrane Components
+# Introducing Telemetry for Membrane Components in `membrane_core` v1.2
 Observability is a crucial aspect of any modern media pipeline, and we’re excited to introduce a new feature that enhances visibility into Membrane's inner workings — **:telemetry events for Membrane Components**!
 
  With this new capability, you can monitor and analyze component interactions in real-time, gaining valuable insights into performance and potential bottlenecks.
