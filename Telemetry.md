@@ -46,7 +46,7 @@ To enable telemetry in your Membrane project, follow these steps:
         ]
       ]
    ```
-2. **Use simple Console reporter** to obtain telemetric insight:
+2. **Use simple Console reporter** to gain telemetric insight:
    ```elixir
    Telemetry.Metrics.ConsoleReporter.start_link(metrics: [
       Telemetry.Metrics.last_value("membrane.element.handle_buffer.stop.duration")
