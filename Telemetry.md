@@ -1,15 +1,15 @@
 
 ![demo-gif](https://github.com/user-attachments/assets/afe95df6-d2ed-422c-9c92-7e26fa4634e7)
 
-# Introducing Telemetry in `membrane_core v1.2`
+# Introducing Telemetry Tracing in `membrane_core v1.2`
 Observability is a crucial aspect of any modern media pipeline, and we’re excited to introduce a new feature that enhances visibility into Membrane's inner workings — **:telemetry events for Membrane Components**!
 
  With this new capability, you can monitor and analyze component interactions in real-time, gaining valuable insights into performance and potential bottlenecks.
 
 
-## Why Telemetry?
+## Why Telemetry Tracing?
 
-Membrane is designed to build highly efficient multimedia pipelines, but as complexity grows, debugging and performance tuning can become challenging. Telemetry provides:
+Membrane is designed to build highly efficient multimedia pipelines, but as complexity grows, debugging and performance tuning can become challenging. Telemetry Tracing provides:
 
 - **Real-time insights** into component execution
 - **Detailed breakdown** of component execution, with a customizable level of granularity down to tracing each callback execution
